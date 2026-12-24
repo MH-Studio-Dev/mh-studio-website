@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mhstudio.co.kr/sitemap.xml
+Sitemap: https://www.mhstudio.co.kr/bouquetroad/sitemap.xml
