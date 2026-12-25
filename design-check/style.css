@@ -264,6 +264,8 @@ tr:last-child > * { border-bottom: 0; }
 }
 
 @media (max-width: 440px) {
+  .social { gap: 6px; }
+  .social a { padding: 0 8px; }
   html[lang="en"] .brand img { width: 49px; object-fit: cover; object-position: left; }
   html[lang="en"] .shelf strong { font-size: 12.5px; letter-spacing: -.02em; }
   html[lang="en"] .shelf small { font-size: 11px; letter-spacing: -.02em; }
@@ -276,8 +278,8 @@ tr:last-child > * { border-bottom: 0; }
   .brand img { width: 49px; object-fit: cover; object-position: left; }
   .home-hero h1 { font-size: 28px; }
   .shelf img { width: 72px; height: 72px; border-radius: 17px; }
-  .social { gap: 6px; }
-  .social a { gap: 5px; padding: 0 6px; font-size: 14px; }
+  .social a { gap: 5px; padding: 0 4px; font-size: 14px; }
+  html[lang="en"] .social a { gap: 4px; font-size: 13px; }
   .social svg { width: 18px; height: 18px; }
 }
 
